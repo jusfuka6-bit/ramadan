@@ -52,6 +52,12 @@
           "rating": 1,
           "comment": "যয",
           "ts": 1797585413
+        },
+        {
+          "reviewer": "ছয",
+          "rating": 2,
+          "comment": "যম",
+          "ts": 1797585429
         }
       ],
       "post_iftar": [
