@@ -34,6 +34,12 @@
           "rating": 5,
           "comment": "Jv",
           "ts": 1797582894
+        },
+        {
+          "reviewer": "বেনামী",
+          "rating": 2,
+          "comment": "থম",
+          "ts": 1797583651
         }
       ],
       "post_iftar": [
